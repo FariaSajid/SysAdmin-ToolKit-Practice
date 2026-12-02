@@ -34,17 +34,3 @@ npx serve public
 4. GitHub repo, Settings, Secrets and variables, Actions, Secrets tab, add:
    `VERCEL_TOKEN`, `VERCEL_ORG_ID`, `VERCEL_PROJECT_ID`.
 5. Push to `main`. All 4 jobs should turn green and the site goes live.
-
-*Some Error to fail a pipeline*
-
-lint -> Saari .js files ->	Code ki style aur chhoti galtiyan (unused variable, semicolon, double quotes)
-public/app.js -> semicolon remove ;
-
-test -> tests/*.test.js ->	Code sahi jawab deta hai ya nahi
-public/tools/ip.js -> <= 255 ko < 255 (line 12)
-
-site-check -> scripts/check-site.js -> dekhta hai Zaroori files maujood hain aur vercel.json sahi hai
-scripts/check-site.js -> style.css ka naam badal kar styles.css
-
-deploy -> .github/workflows/ci.yml -> Vercel tak pahunchna aur site publish karna
-.github/workflows/ci.yml -> replace TOKEN with TOKN
