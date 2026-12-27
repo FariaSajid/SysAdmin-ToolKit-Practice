@@ -1,5 +1,6 @@
 import { symbolicToOctal, octalToSymbolic } from "./tools/chmod.js";
 import { isValidIPv4, ipType } from "./tools/ip.js";
+import { calculateSubnet } from "./tools/subnet.js";
 
 // ---- chmod calculator ----
 const chmodInput = document.getElementById("chmod-input");
