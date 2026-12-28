@@ -26,3 +26,22 @@ ipBtn.addEventListener("click", () => {
     ? `Valid IPv4 (${ipType(value)})`
     : "Invalid IPv4 address";
 });
+
+// ---- Subnet calculator ----
+const subnetInput = document.getElementById("subnet-input");
+const subnetBtn = document.getElementById("subnet-btn");
+const subnetOutput = document.getElementById("subnet-output");
+
+subnetBtn.addEventListener("click", () => {
+  const info = calculateSubnet(subnetInput.value);
+  subnetOutput.textContent = info === null
+    ? "Invalid input. Use the format 192.168.1.10/24"
+    : [
+      `Network: ${info.network}/${info.prefix}`,
+      `Broadcast: ${info.broadcast}`,
+      `Subnet mask: ${info.mask}`,
+      `First host: ${info.firstHost}`,
+      `Last host: ${info.lastHost}`,
+      `Usable hosts: ${info.hosts}`,
+    ].join("\n");
+});
