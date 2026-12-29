@@ -96,3 +96,7 @@ footer {
   color: #64748b;
   font-size: 0.8rem;
 }
+
+#subnet-output {
+  white-space: pre-line;
+}
