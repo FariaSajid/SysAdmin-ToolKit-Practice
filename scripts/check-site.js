@@ -7,6 +7,7 @@ const required = [
   "public/app.js",
   "public/tools/chmod.js",
   "public/tools/ip.js",
+  "public/tools/subnet.js",
   "vercel.json",
 ];
 
